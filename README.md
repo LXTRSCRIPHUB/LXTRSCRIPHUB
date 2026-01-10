@@ -1,4 +1,4 @@
-# 🧑🏻‍💻 LXTRXDD 
+# 🧑🏻‍💻 nspt
 
 **`Desenvolvedor FullStack`**
 Atualmente estou desenvolvendo um script universal, projetado para oferecer compatibilidade com diversos executores. A solução integra funcionalidades premium (pagas), garantindo maior desempenho, estabilidade e recursos avançados para os usuários. O objetivo principal é criar uma ferramenta prática, acessível e eficiente, capaz de atender diferentes necessidades em um único script
